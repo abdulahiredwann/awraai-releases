@@ -1,0 +1,9 @@
+# Installers are never committed — GitHub rejects files over 100 MB pushed
+# through git, and history would grow ~300 MB per release. They are uploaded
+# as Release assets instead (2 GB limit, outside git history).
+*.dmg
+*.exe
+*.AppImage
+*.deb
+*.zip
+*.blockmap
